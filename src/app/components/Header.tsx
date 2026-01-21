@@ -22,50 +22,52 @@ export function Header() {
             <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary">
               <BarChart3 className="h-5 w-5 text-primary-foreground" />
             </div>
-            <span className="text-lg font-semibold text-foreground">DataExpert</span>
+            <span className="text-lg font-semibold text-foreground">
+              DataExpert
+            </span>
           </div>
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex md:items-center md:gap-6">
             <button
               onClick={() => scrollToSection("services")}
-              className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+              className="text-base cursor-pointer text-muted-foreground transition-colors hover:text-foreground"
             >
               Services
             </button>
             <button
               onClick={() => scrollToSection("portfolio")}
-              className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+              className="text-base cursor-pointer text-muted-foreground transition-colors hover:text-foreground"
             >
               Portfolio
             </button>
             <button
               onClick={() => scrollToSection("process")}
-              className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+              className="text-base cursor-pointer text-muted-foreground transition-colors hover:text-foreground"
             >
               Process
             </button>
             <button
               onClick={() => scrollToSection("testimonials")}
-              className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+              className="text-base cursor-pointer text-muted-foreground transition-colors hover:text-foreground"
             >
               Testimonials
             </button>
             <button
               onClick={() => scrollToSection("pricing")}
-              className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+              className="text-base cursor-pointer text-muted-foreground transition-colors hover:text-foreground"
             >
               Pricing
             </button>
             <button
               onClick={() => scrollToSection("contact")}
-              className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+              className="text-base cursor-pointer text-muted-foreground transition-colors hover:text-foreground"
             >
               Contact
             </button>
             <Button
               onClick={() => scrollToSection("contact")}
-              className="bg-accent text-accent-foreground hover:bg-accent/90"
+              className="bg-accent cursor-pointer text-accent-foreground hover:bg-accent/90"
             >
               Get Free Consultation
             </Button>
@@ -76,7 +78,11 @@ export function Header() {
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="md:hidden inline-flex items-center justify-center rounded-md p-2 text-muted-foreground hover:bg-muted hover:text-foreground"
           >
-            {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+            {mobileMenuOpen ? (
+              <X className="h-6 w-6" />
+            ) : (
+              <Menu className="h-6 w-6" />
+            )}
           </button>
         </div>
 
@@ -86,37 +92,37 @@ export function Header() {
             <div className="flex flex-col gap-4">
               <button
                 onClick={() => scrollToSection("services")}
-                className="text-sm text-muted-foreground hover:text-foreground text-left"
+                className="text-base text-muted-foreground hover:text-foreground text-left"
               >
                 Services
               </button>
               <button
                 onClick={() => scrollToSection("portfolio")}
-                className="text-sm text-muted-foreground hover:text-foreground text-left"
+                className="text-base text-muted-foreground hover:text-foreground text-left"
               >
                 Portfolio
               </button>
               <button
                 onClick={() => scrollToSection("process")}
-                className="text-sm text-muted-foreground hover:text-foreground text-left"
+                className="text-base text-muted-foreground hover:text-foreground text-left"
               >
                 Process
               </button>
               <button
                 onClick={() => scrollToSection("testimonials")}
-                className="text-sm text-muted-foreground hover:text-foreground text-left"
+                className="text-base text-muted-foreground hover:text-foreground text-left"
               >
                 Testimonials
               </button>
               <button
                 onClick={() => scrollToSection("pricing")}
-                className="text-sm text-muted-foreground hover:text-foreground text-left"
+                className="text-base text-muted-foreground hover:text-foreground text-left"
               >
                 Pricing
               </button>
               <button
                 onClick={() => scrollToSection("contact")}
-                className="text-sm text-muted-foreground hover:text-foreground text-left"
+                className="text-base text-muted-foreground hover:text-foreground text-left"
               >
                 Contact
               </button>

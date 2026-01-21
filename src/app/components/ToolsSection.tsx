@@ -36,8 +36,8 @@ export function ToolsSection() {
             Tools & Expertise
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Leveraging the best tools and following industry best practices to deliver exceptional
-            results.
+            Leveraging the best tools and following industry best practices to
+            deliver exceptional results.
           </p>
         </motion.div>
 
@@ -64,14 +64,16 @@ export function ToolsSection() {
                   className="bg-white rounded-lg p-4 border-2 border-muted hover:border-primary/30 transition-colors"
                 >
                   <div className="flex items-center justify-between mb-2">
-                    <span className="font-medium text-foreground">{tool.name}</span>
+                    <span className="font-medium text-foreground">
+                      {tool.name}
+                    </span>
                     <Badge
                       variant={
                         tool.level === "Expert"
                           ? "default"
                           : tool.level === "Advanced"
-                          ? "secondary"
-                          : "outline"
+                            ? "secondary"
+                            : "outline"
                       }
                       className={
                         tool.level === "Expert"
@@ -90,8 +92,8 @@ export function ToolsSection() {
                           tool.level === "Expert"
                             ? "100%"
                             : tool.level === "Advanced"
-                            ? "85%"
-                            : "70%",
+                              ? "85%"
+                              : "70%",
                       }}
                       viewport={{ once: true }}
                       transition={{ duration: 1, delay: index * 0.05 + 0.3 }}
@@ -99,8 +101,8 @@ export function ToolsSection() {
                         tool.level === "Expert"
                           ? "bg-secondary"
                           : tool.level === "Advanced"
-                          ? "bg-primary"
-                          : "bg-accent"
+                            ? "bg-primary"
+                            : "bg-accent"
                       }`}
                     />
                   </div>
@@ -122,8 +124,8 @@ export function ToolsSection() {
             </h3>
             <div className="bg-white rounded-lg border-2 border-muted p-6">
               <p className="text-muted-foreground mb-6">
-                I follow industry best practices to ensure your solutions are reliable,
-                maintainable, and scalable.
+                I follow industry best practices to ensure your solutions are
+                reliable, maintainable, and scalable.
               </p>
               <ul className="space-y-3">
                 {bestPractices.map((practice, index) => (
@@ -135,7 +137,7 @@ export function ToolsSection() {
                     transition={{ duration: 0.3, delay: index * 0.1 }}
                     className="flex items-start gap-3"
                   >
-                    <span className="flex-shrink-0 w-6 h-6 rounded-full bg-secondary/20 text-secondary flex items-center justify-center text-sm font-bold">
+                    <span className="flex-shrink-0 w-6 h-6 rounded-full bg-secondary/20 text-secondary flex items-center justify-center text-base font-bold">
                       ✓
                     </span>
                     <span className="text-foreground">{practice}</span>
@@ -153,8 +155,9 @@ export function ToolsSection() {
                   <h4 className="font-semibold text-foreground mb-1">
                     Years of Experience
                   </h4>
-                  <p className="text-sm text-muted-foreground">
-                    Delivering data solutions across multiple industries and business sizes.
+                  <p className="text-base text-muted-foreground">
+                    Delivering data solutions across multiple industries and
+                    business sizes.
                   </p>
                 </div>
               </div>

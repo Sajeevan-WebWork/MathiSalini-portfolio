@@ -22,12 +22,13 @@ export function HeroSection() {
             className="text-center lg:text-left"
           >
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground mb-6 leading-tight">
-              Clear Reports. Powerful Dashboards.{" "}
+              Clear Reports. Powerful Dashboardsl.{" "}
               <span className="text-primary">Better Business Decisions.</span>
             </h1>
             <p className="text-lg sm:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto lg:mx-0">
-              I help businesses automate Google Sheets reports and build interactive Power BI
-              dashboards that turn raw data into actionable insights.
+              I help businesses automate Google Sheets reports and build
+              interactive Power BI dashboards that turn raw data into actionable
+              insights.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
               <Button
@@ -49,7 +50,7 @@ export function HeroSection() {
             </div>
 
             {/* Trust Indicators */}
-            <div className="mt-12 flex flex-wrap gap-6 justify-center lg:justify-start text-sm text-muted-foreground">
+            <div className="mt-12 flex flex-wrap gap-6 justify-center lg:justify-start text-base text-muted-foreground">
               <div className="flex items-center gap-2">
                 <span className="font-semibold text-primary text-2xl">50+</span>
                 <span>Projects Delivered</span>
@@ -59,7 +60,9 @@ export function HeroSection() {
                 <span>Industries Served</span>
               </div>
               <div className="flex items-center gap-2">
-                <span className="font-semibold text-primary text-2xl">100%</span>
+                <span className="font-semibold text-primary text-2xl">
+                  100%
+                </span>
                 <span>Client Satisfaction</span>
               </div>
             </div>
@@ -88,8 +91,10 @@ export function HeroSection() {
               transition={{ duration: 0.5, delay: 0.4 }}
               className="absolute -bottom-4 -left-4 bg-white rounded-xl shadow-xl p-4 border"
             >
-              <div className="text-sm text-muted-foreground">Time Saved</div>
-              <div className="text-2xl font-bold text-secondary">40+ hrs/mo</div>
+              <div className="text-base text-muted-foreground">Time Saved</div>
+              <div className="text-2xl font-bold text-secondary">
+                40+ hrs/mo
+              </div>
             </motion.div>
 
             <motion.div
@@ -98,7 +103,7 @@ export function HeroSection() {
               transition={{ duration: 0.5, delay: 0.5 }}
               className="absolute -top-4 -right-4 bg-white rounded-xl shadow-xl p-4 border"
             >
-              <div className="text-sm text-muted-foreground">Accuracy</div>
+              <div className="text-base text-muted-foreground">Accuracy</div>
               <div className="text-2xl font-bold text-accent">99.9%</div>
             </motion.div>
           </motion.div>

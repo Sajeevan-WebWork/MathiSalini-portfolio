@@ -1,4 +1,10 @@
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/app/components/ui/card";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/app/components/ui/card";
 import { Button } from "@/app/components/ui/button";
 import { Badge } from "@/app/components/ui/badge";
 import { Check } from "lucide-react";
@@ -73,8 +79,8 @@ export function PricingSection() {
             Flexible Pricing Options
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Choose the engagement model that works best for your business. All plans include
-            quality work and clear communication.
+            Choose the engagement model that works best for your business. All
+            plans include quality work and clear communication.
           </p>
         </motion.div>
 
@@ -104,7 +110,7 @@ export function PricingSection() {
               >
                 <CardHeader>
                   <CardTitle className="text-xl">{plan.name}</CardTitle>
-                  <CardDescription className="text-sm min-h-[40px]">
+                  <CardDescription className="text-base min-h-[40px]">
                     {plan.description}
                   </CardDescription>
                   <div className="mt-4">
@@ -118,7 +124,9 @@ export function PricingSection() {
                     {plan.features.map((feature) => (
                       <li key={feature} className="flex items-start gap-2">
                         <Check className="h-5 w-5 text-secondary flex-shrink-0 mt-0.5" />
-                        <span className="text-sm text-muted-foreground">{feature}</span>
+                        <span className="text-base text-muted-foreground">
+                          {feature}
+                        </span>
                       </li>
                     ))}
                   </ul>
@@ -130,7 +138,9 @@ export function PricingSection() {
                     }`}
                     onClick={scrollToContact}
                   >
-                    {plan.price === "Custom Quote" ? "Contact for Quote" : "Get Started"}
+                    {plan.price === "Custom Quote"
+                      ? "Contact for Quote"
+                      : "Get Started"}
                   </Button>
                 </CardContent>
               </Card>

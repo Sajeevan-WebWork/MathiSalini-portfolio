@@ -81,9 +81,10 @@ export function TestimonialsSection() {
             Trusted by Business Leaders
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Don't just take my word for it. Here's what clients say about working with me.
+            Don't just take my word for it. Here's what clients say about
+            working with me.
           </p>
-          <div className="mt-6 flex items-center justify-center gap-8 flex-wrap text-sm text-muted-foreground">
+          <div className="mt-6 flex items-center justify-center gap-8 flex-wrap text-base text-muted-foreground">
             <div className="flex items-center gap-2">
               <span className="font-semibold text-2xl text-primary">30+</span>
               <span>Happy Clients</span>
@@ -134,10 +135,10 @@ export function TestimonialsSection() {
                       <div className="font-semibold text-foreground">
                         {testimonial.name}
                       </div>
-                      <div className="text-sm text-muted-foreground">
+                      <div className="text-base text-muted-foreground">
                         {testimonial.role}
                       </div>
-                      <div className="text-xs text-muted-foreground">
+                      <div className="text-base text-muted-foreground">
                         {testimonial.company}
                       </div>
                     </div>

@@ -1,12 +1,19 @@
 import { FileSpreadsheet, BarChart3, Database, Settings } from "lucide-react";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/app/components/ui/card";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/app/components/ui/card";
 import { motion } from "motion/react";
 
 const services = [
   {
     icon: FileSpreadsheet,
     title: "Google Sheets Reporting & Automation",
-    description: "Streamline your reporting with automated Google Sheets solutions.",
+    description:
+      "Streamline your reporting with automated Google Sheets solutions.",
     features: [
       "Automated reports",
       "Advanced formulas & functions",
@@ -72,8 +79,8 @@ export function ServicesSection() {
             Services That Drive Results
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            From automation to visualization, I provide comprehensive data solutions that help you
-            make better decisions faster.
+            From automation to visualization, I provide comprehensive data
+            solutions that help you make better decisions faster.
           </p>
         </motion.div>
 
@@ -88,7 +95,9 @@ export function ServicesSection() {
             >
               <Card className="h-full hover:shadow-lg transition-shadow duration-300 border-2 hover:border-primary/20">
                 <CardHeader>
-                  <div className={`w-12 h-12 rounded-lg bg-muted flex items-center justify-center mb-4 ${service.color}`}>
+                  <div
+                    className={`w-12 h-12 rounded-lg bg-muted flex items-center justify-center mb-4 ${service.color}`}
+                  >
                     <service.icon className="h-6 w-6" />
                   </div>
                   <CardTitle>{service.title}</CardTitle>
@@ -101,7 +110,9 @@ export function ServicesSection() {
                     {service.features.map((feature) => (
                       <li key={feature} className="flex items-start gap-2">
                         <span className="text-secondary mt-1">✓</span>
-                        <span className="text-sm text-muted-foreground">{feature}</span>
+                        <span className="text-base text-muted-foreground">
+                          {feature}
+                        </span>
                       </li>
                     ))}
                   </ul>

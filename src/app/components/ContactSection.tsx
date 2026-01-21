@@ -1,5 +1,11 @@
 import { useState } from "react";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/app/components/ui/card";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/app/components/ui/card";
 import { Button } from "@/app/components/ui/button";
 import { Input } from "@/app/components/ui/input";
 import { Textarea } from "@/app/components/ui/textarea";
@@ -17,7 +23,7 @@ export function ContactSection() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    
+
     // Validate form
     if (!formData.name || !formData.email || !formData.message) {
       toast.error("Please fill in all fields");
@@ -26,7 +32,7 @@ export function ContactSection() {
 
     // Simulate form submission
     toast.success("Message sent! I'll get back to you within 24 hours.");
-    
+
     // Reset form
     setFormData({
       name: "",
@@ -35,7 +41,9 @@ export function ContactSection() {
     });
   };
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+  const handleChange = (
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
+  ) => {
     setFormData({
       ...formData,
       [e.target.name]: e.target.value,
@@ -56,8 +64,8 @@ export function ContactSection() {
             Let's Work Together
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Have a project in mind? Fill out the form below or reach out directly. I typically
-            respond within 24 hours.
+            Have a project in mind? Fill out the form below or reach out
+            directly. I typically respond within 24 hours.
           </p>
         </motion.div>
 
@@ -71,10 +79,13 @@ export function ContactSection() {
             className="space-y-6"
           >
             <div>
-              <h3 className="text-xl font-semibold text-foreground mb-4">Get in Touch</h3>
+              <h3 className="text-xl font-semibold text-foreground mb-4">
+                Get in Touch
+              </h3>
               <p className="text-muted-foreground mb-6">
-                I'm currently accepting new projects and would love to hear about yours. Whether you
-                need a one-time report or ongoing support, let's discuss how I can help.
+                I'm currently accepting new projects and would love to hear
+                about yours. Whether you need a one-time report or ongoing
+                support, let's discuss how I can help.
               </p>
             </div>
 
@@ -115,7 +126,9 @@ export function ContactSection() {
                     </div>
                     <div>
                       <CardTitle className="text-base">Availability</CardTitle>
-                      <CardDescription>Mon - Fri, 9am - 6pm EST</CardDescription>
+                      <CardDescription>
+                        Mon - Fri, 9am - 6pm EST
+                      </CardDescription>
                     </div>
                   </div>
                 </CardHeader>
@@ -123,8 +136,10 @@ export function ContactSection() {
             </div>
 
             <div className="bg-muted/50 rounded-lg p-6 border-2 border-muted">
-              <h4 className="font-semibold text-foreground mb-2">What to Expect</h4>
-              <ul className="space-y-2 text-sm text-muted-foreground">
+              <h4 className="font-semibold text-foreground mb-2">
+                What to Expect
+              </h4>
+              <ul className="space-y-2 text-base text-muted-foreground">
                 <li className="flex items-start gap-2">
                   <span className="text-primary mt-0.5">1.</span>
                   <span>Initial response within 24 hours</span>
@@ -156,7 +171,8 @@ export function ContactSection() {
               <CardHeader>
                 <CardTitle>Send a Message</CardTitle>
                 <CardDescription>
-                  Fill out the form and I'll get back to you as soon as possible.
+                  Fill out the form and I'll get back to you as soon as
+                  possible.
                 </CardDescription>
               </CardHeader>
               <CardContent>
@@ -209,8 +225,9 @@ export function ContactSection() {
                     Send Message
                   </Button>
 
-                  <p className="text-xs text-muted-foreground text-center">
-                    By submitting this form, you agree to be contacted about your project.
+                  <p className="text-base text-muted-foreground text-center">
+                    By submitting this form, you agree to be contacted about
+                    your project.
                   </p>
                 </form>
               </CardContent>

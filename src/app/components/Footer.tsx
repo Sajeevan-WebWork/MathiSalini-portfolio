@@ -22,16 +22,16 @@ export function Footer() {
               </div>
               <span className="text-lg font-semibold">DataExpert</span>
             </div>
-            <p className="text-sm text-white/70">
-              Transforming data into actionable insights through Google Sheets automation and Power
-              BI dashboards.
+            <p className="text-base text-white/70">
+              Transforming data into actionable insights through Google Sheets
+              automation and Power BI dashboards.
             </p>
           </div>
 
           {/* Quick Links */}
           <div>
             <h4 className="font-semibold mb-4">Quick Links</h4>
-            <ul className="space-y-2 text-sm text-white/70">
+            <ul className="space-y-2 text-base text-white/70">
               <li>
                 <button
                   onClick={() => scrollToSection("services")}
@@ -70,7 +70,7 @@ export function Footer() {
           {/* Services */}
           <div>
             <h4 className="font-semibold mb-4">Services</h4>
-            <ul className="space-y-2 text-sm text-white/70">
+            <ul className="space-y-2 text-base text-white/70">
               <li>Google Sheets Automation</li>
               <li>Power BI Dashboards</li>
               <li>Data Cleanup</li>
@@ -81,7 +81,7 @@ export function Footer() {
           {/* Contact */}
           <div>
             <h4 className="font-semibold mb-4">Connect</h4>
-            <ul className="space-y-2 text-sm text-white/70">
+            <ul className="space-y-2 text-base text-white/70">
               <li>
                 <a
                   href="mailto:hello@dataexpert.com"
@@ -115,11 +115,15 @@ export function Footer() {
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-white/10">
-          <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-white/70">
+          <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-base text-white/70">
             <p>© {currentYear} DataExpert. All rights reserved.</p>
             <div className="flex gap-6">
-              <button className="hover:text-white transition-colors">Privacy Policy</button>
-              <button className="hover:text-white transition-colors">Terms of Service</button>
+              <button className="hover:text-white transition-colors">
+                Privacy Policy
+              </button>
+              <button className="hover:text-white transition-colors">
+                Terms of Service
+              </button>
             </div>
           </div>
         </div>

@@ -6,19 +6,22 @@ const steps = [
     number: 1,
     icon: MessageSquare,
     title: "Requirement Discussion",
-    description: "We'll discuss your reporting needs, pain points, and desired outcomes.",
+    description:
+      "We'll discuss your reporting needs, pain points, and desired outcomes.",
   },
   {
     number: 2,
     icon: Search,
     title: "Data Review & Planning",
-    description: "I'll analyze your data sources and design the optimal solution architecture.",
+    description:
+      "I'll analyze your data sources and design the optimal solution architecture.",
   },
   {
     number: 3,
     icon: Palette,
     title: "Report / Dashboard Design",
-    description: "You'll review mockups and provide feedback before development begins.",
+    description:
+      "You'll review mockups and provide feedback before development begins.",
   },
   {
     number: 4,
@@ -30,7 +33,8 @@ const steps = [
     number: 5,
     icon: Rocket,
     title: "Delivery & Support",
-    description: "Launch your solution with training, documentation, and ongoing support.",
+    description:
+      "Launch your solution with training, documentation, and ongoing support.",
   },
 ];
 
@@ -49,8 +53,8 @@ export function ProcessSection() {
             A Clear, Proven Process
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            From initial consultation to delivery, I follow a structured approach that ensures your
-            project succeeds.
+            From initial consultation to delivery, I follow a structured
+            approach that ensures your project succeeds.
           </p>
         </motion.div>
 
@@ -83,13 +87,13 @@ export function ProcessSection() {
                     <step.icon className="h-7 w-7" />
                   </div>
                   <div className="bg-white rounded-lg p-4 border-2 border-muted hover:border-primary/30 transition-colors h-full">
-                    <div className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-secondary/20 text-secondary font-bold mb-3 text-sm">
+                    <div className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-secondary/20 text-secondary font-bold mb-3 text-base">
                       {step.number}
                     </div>
-                    <h3 className="font-semibold text-foreground mb-2 text-sm">
+                    <h3 className="font-semibold text-foreground mb-2 text-base">
                       {step.title}
                     </h3>
-                    <p className="text-xs text-muted-foreground">
+                    <p className="text-base text-muted-foreground">
                       {step.description}
                     </p>
                   </div>
@@ -128,13 +132,13 @@ export function ProcessSection() {
               </div>
 
               <div className="flex-1 bg-white rounded-lg p-4 border-2 border-muted hover:border-primary/30 transition-colors">
-                <div className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-secondary/20 text-secondary font-bold mb-2 text-sm">
+                <div className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-secondary/20 text-secondary font-bold mb-2 text-base">
                   {step.number}
                 </div>
                 <h3 className="font-semibold text-foreground mb-2">
                   {step.title}
                 </h3>
-                <p className="text-sm text-muted-foreground">
+                <p className="text-base text-muted-foreground">
                   {step.description}
                 </p>
               </div>
